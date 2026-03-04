@@ -8,11 +8,11 @@ fun main() {
 
     val testFile = File("test2.txt")
 
-    try {
+    if (testFile.exists()) {
         testFile.readLines().forEach {
             println("new line content : $it")
-    }
-    } catch (exception: IOException) {
-        println("error while reading file")
-    }
+        }
+    }else (
+            testFile.createNewFile()
+            )
 }
