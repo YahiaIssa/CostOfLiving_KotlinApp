@@ -10,10 +10,13 @@ plugins {
 dependencies {
     // Project "app" depends on project "utils". (Project paths are separated with ":", so ":utils" refers to the top-level "utils" project.)
     implementation(project(":utils"))
+    implementation("io.arrow-kt:arrow-core:1.2.1")
+    implementation("io.insert-koin:koin-core:4.0.2")
+
 }
 
 application {
     // Define the Fully Qualified Name for the application main class
-    // (Note that Kotlin compiles `App.kt` to a class with FQN `com.example.app.AppKt`.)
-    mainClass = "org.example.app.AppKt"
+    // (Note that Kotlin compiles `Main.kt` to a class with FQN `org.example.app.MainKt`.)
+    mainClass = "org.example.app.MainKt"
 }
