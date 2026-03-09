@@ -5,14 +5,17 @@ data class City(
     val countryName: String,
     val mealsPrice: MealsPrice,
     val beveragesPrice: BeveragesPrice,
+    val fruitAndVegetablesPrice: Float,
     val foodPrice: FoodPrice,
-    val fruitAndVegetablesPrice: FruitAndVegetablesPrice,
-    val transportationsPrice: TransportationsPrice,
-    val carsPrice: CarsPrice,
     val servicesPrice: ServicesPrice,
     val clothesPrice: ClothesPrice,
+    val transportationsPrice: TransportationsPrice,
+    val carsPrice: CarsPrice,
+
+
     val realEstatesPrice: RealEstatesPrice,
-    val isCapital: Boolean? = null,
     val averageMonthlySalaryAfterTax: Float? = null,
     val isDataHighQuality: Boolean,
-)
+    val isCapital: Boolean? = null,
+
+    )

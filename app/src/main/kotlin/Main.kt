@@ -10,9 +10,9 @@ import org.koin.mp.KoinPlatform.getKoin
 fun main() {
   startKoin {
     modules ( appModule, useCaseModule )
-
   }
   val ui: CostOfLivingConsoleUI=getKoin().get()
   ui.start()
 
 }
+

@@ -5,7 +5,6 @@ import org.example.app.model.CarsPrice
 import org.example.app.model.City
 import org.example.app.model.ClothesPrice
 import org.example.app.model.FoodPrice
-import org.example.app.model.FruitAndVegetablesPrice
 import org.example.app.model.MealsPrice
 import org.example.app.model.RealEstatesPrice
 import org.example.app.model.ServicesPrice
@@ -36,6 +35,7 @@ class CitisCsvParser {
                 importedBeerBottle0_33LInMarket = cityInfo.getFloat(ColumnIndex.IMPORTED_BEER_A_THIRD_OF_LITER_BOTTLE_AT_THE_MARKET),
                 cigarettes20PackMarlboro = cityInfo.getFloat(ColumnIndex.CIGARETTES_20_PACK_MARLBORO)
             ),
+            fruitAndVegetablesPrice = 1.5f,
             foodPrice = FoodPrice(
                 loafOfFrishwithebread500g = cityInfo.getFloat(ColumnIndex.LOAF_OF_FRESH_WHITE_BREAD_500G),
                 riceWhite1kg = cityInfo.getFloat(ColumnIndex.RICE_WHITE_1KG),
@@ -43,27 +43,6 @@ class CitisCsvParser {
                 localCheese1kg = cityInfo.getFloat(ColumnIndex.LOCAL_CHEESE_1KG),
                 chikenFillets1kg = cityInfo.getFloat(ColumnIndex.CHICKEN_FILLETS_1KG),
                 beefRound1kgOrEquivalentBackLegRedmeat = cityInfo.getFloat(ColumnIndex.BEEF_ROUND_1KG_OR_EQUIVALENT_BACK_LEG_RED_MEAT)
-            ),
-            fruitAndVegetablesPrice = FruitAndVegetablesPrice(
-                apples1Kg = cityInfo.getFloat(ColumnIndex.APPLES_1KG),
-                banana1Kg = cityInfo.getFloat(ColumnIndex.BANANA_1KG),
-                oranges1Kg = cityInfo.getFloat(ColumnIndex.ORANGES_1KG),
-                tomato1Kg = cityInfo.getFloat(ColumnIndex.TOMATO_1KG),
-                potato1Kg = cityInfo.getFloat(ColumnIndex.POTATO_1KG),
-                onion1Kg = cityInfo.getFloat(ColumnIndex.ONION_1KG),
-                lettuce1Head = cityInfo.getFloat(ColumnIndex.LETTUCE_ONE_HEAD)
-            ),
-            transportationsPrice = TransportationsPrice(
-                oneWayTicketLocalTransport = cityInfo.getFloat(ColumnIndex.ONE_WAY_TICKET_LOCAL_TRANSPORT),
-                monthlyPassRegularPrice = cityInfo.getFloat(ColumnIndex.MONTHLY_PASS_REGULAR_PRICE),
-                taxiStartNormalTariff = cityInfo.getFloat(ColumnIndex.TAXI_START_NORMAL_TARIFF),
-                taxi1KmNormalTariff = cityInfo.getFloat(ColumnIndex.TAXI_1KM_NORMAL_TARIFF),
-                taxi1HourWaitingNormalTariff = cityInfo.getFloat(ColumnIndex.TAXI_1HOUR_WAITING_NORMAL_TARIFF),
-                gasoline1L = cityInfo.getFloat(ColumnIndex.GASOLINE_ONE_LITER)
-            ),
-            carsPrice = CarsPrice(
-                volkswagenGolf1_4TrendlineOrEquivalentNewCar = cityInfo.getFloat(ColumnIndex.VOLKSWAGEN_GOLF_1_4_90KW_TREND_LINE_OR_EQUIVALENT_NEW_CAR),
-                toyotaCorollaSedan1_6ComfortOrEquivalentNewCar = cityInfo.getFloat(ColumnIndex.TOYOTA_COROLLA_SEDAN_1_6L_97KW_COMFORT_OR_EQUIVALENT_NEW_CAR)
             ),
             servicesPrice = ServicesPrice(
                 basicUtilitiesFor85m2Apartment = cityInfo.getFloat(ColumnIndex.BASIC_ELECTRICITY_HEATING_COOLING_WATER_GARBAGE_FOR_85M2_APARTMENT),
@@ -81,6 +60,18 @@ class CitisCsvParser {
                 pairOfNikeRunningShoesMidRange = cityInfo.getFloat(ColumnIndex.ONE_PAIR_OF_NIKE_RUNNING_SHOES_MID_RANGE),
                 pairOfMenLeatherBusinessShoes = cityInfo.getFloat(ColumnIndex.ONE_PAIR_OF_MEN_LEATHER_BUSINESS_SHOES)
             ),
+            transportationsPrice = TransportationsPrice(
+                oneWayTicketLocalTransport = cityInfo.getFloat(ColumnIndex.ONE_WAY_TICKET_LOCAL_TRANSPORT),
+                monthlyPassRegularPrice = cityInfo.getFloat(ColumnIndex.MONTHLY_PASS_REGULAR_PRICE),
+                taxiStartNormalTariff = cityInfo.getFloat(ColumnIndex.TAXI_START_NORMAL_TARIFF),
+                taxi1KmNormalTariff = cityInfo.getFloat(ColumnIndex.TAXI_1KM_NORMAL_TARIFF),
+                taxi1HourWaitingNormalTariff = cityInfo.getFloat(ColumnIndex.TAXI_1HOUR_WAITING_NORMAL_TARIFF),
+                gasoline1L = cityInfo.getFloat(ColumnIndex.GASOLINE_ONE_LITER)
+            ),
+            carsPrice = CarsPrice(
+                volkswagenGolf1_4TrendlineOrEquivalentNewCar = cityInfo.getFloat(ColumnIndex.VOLKSWAGEN_GOLF_1_4_90KW_TREND_LINE_OR_EQUIVALENT_NEW_CAR),
+                toyotaCorollaSedan1_6ComfortOrEquivalentNewCar = cityInfo.getFloat(ColumnIndex.TOYOTA_COROLLA_SEDAN_1_6L_97KW_COMFORT_OR_EQUIVALENT_NEW_CAR)
+            ),
             realEstatesPrice = RealEstatesPrice(
                 apartment1BedroomCityCentre = cityInfo.getFloat(ColumnIndex.APARTMENT_ONE_BEDROOM_IN_CITY_CENTRE),
                 apartment1BedroomOutsideOfCentre = cityInfo.getFloat(ColumnIndex.APARTMENT_ONE_BEDROOM_OUTSIDE_OF_CENTRE),
@@ -88,8 +79,7 @@ class CitisCsvParser {
                 apartment3BedroomsOutsideOfCentre = cityInfo.getFloat(ColumnIndex.APARTMENT_3_BEDROOMS_OUTSIDE_OF_CENTRE),
                 pricePerSquareMeterToBuyApartmentInCityCentre = cityInfo.getFloat(ColumnIndex.PRICE_PER_SQUARE_METER_TO_BUY_APARTMENT_IN_CITY_CENTRE),
                 pricePerSquareMeterToBuyApartmentOutsideOfCentre = cityInfo.getFloat(ColumnIndex.PRICE_PER_SQUARE_METER_TO_BUY_APARTMENT_OUTSIDE_OF_CENTRE),
-                averageMonthlyNetSalaryAfterTax = cityInfo.getFloat(ColumnIndex.AVERAGE_MONTHLY_NET_SALARY_AFTER_TAX),
-                mortgageInterestRatePercentagesYearly = cityInfo.getFloat(ColumnIndex.MORTGAGE_INTEREST_RATE_IN_PERCENTAGE_YEARLY_FOR_20_YEARS_FIXED_RATE)
+                averageMonthlyNetSalaryAfterTax = cityInfo.getFloat(ColumnIndex.AVERAGE_MONTHLY_NET_SALARY_AFTER_TAX)
             ),
             averageMonthlySalaryAfterTax = cityInfo.getFloat(ColumnIndex.AVERAGE_MONTHLY_NET_SALARY_AFTER_TAX),
             isDataHighQuality = cityInfo.getBoolean(ColumnIndex.DATA_QUALITY) ?: false

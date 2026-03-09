@@ -24,15 +24,15 @@ private fun parseOneLine(line: String): City {
         countryName = cityInfo[ColumnIndex.COUNTRY],
         mealsPrice = constructMealsPricesFromCityInfo(cityInfo),
         beveragesPrice = constructDrinksPricesFromCityInfo(cityInfo),
+        fruitAndVegetablesPrice = 1.5f,
         foodPrice = constructFoodPricesFromCityInfo(cityInfo),
-        fruitAndVegetablesPrice = constructFruitAndVegetablesPricesFromCityInfo(cityInfo),
-        transportationsPrice = constructTransportationsPricesFromCityInfo(cityInfo),
-        carsPrice = constructCarsPricesFromCityInfo(cityInfo),
         servicesPrice = constructServicesPricesFromCityInfo(cityInfo),
         clothesPrice = constructClothesPricesFromCityInfo(cityInfo),
+        transportationsPrice = constructTransportationsPricesFromCityInfo(cityInfo),
+        carsPrice = constructCarsPricesFromCityInfo(cityInfo),
         realEstatesPrice = constructRealEstatesPricesFromCityInfo(cityInfo),
         averageMonthlySalaryAfterTax = cityInfo.getFloat(ColumnIndex.AVERAGE_MONTHLY_NET_SALARY_AFTER_TAX),
-                isDataHighQuality = cityInfo [ColumnIndex.DATA_QUALITY] == "1",
+        isDataHighQuality = cityInfo [ColumnIndex.DATA_QUALITY] == "1",
     )
 }
 
@@ -132,7 +132,6 @@ private fun constructRealEstatesPricesFromCityInfo(cityInfo: List<String>): Real
         pricePerSquareMeterToBuyApartmentInCityCentre = cityInfo.getFloat(ColumnIndex.PRICE_PER_SQUARE_METER_TO_BUY_APARTMENT_IN_CITY_CENTRE),
         pricePerSquareMeterToBuyApartmentOutsideOfCentre = cityInfo.getFloat(ColumnIndex.PRICE_PER_SQUARE_METER_TO_BUY_APARTMENT_OUTSIDE_OF_CENTRE),
         averageMonthlyNetSalaryAfterTax = cityInfo.getFloat(ColumnIndex.AVERAGE_MONTHLY_NET_SALARY_AFTER_TAX),
-        mortgageInterestRatePercentagesYearly = cityInfo.getFloat(ColumnIndex.MORTGAGE_INTEREST_RATE_IN_PERCENTAGE_YEARLY_FOR_20_YEARS_FIXED_RATE),
     )
 }
 

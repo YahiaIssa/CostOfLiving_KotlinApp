@@ -8,5 +8,4 @@ data class RealEstatesPrice(
     val pricePerSquareMeterToBuyApartmentInCityCentre: Float?,
     val pricePerSquareMeterToBuyApartmentOutsideOfCentre: Float?,
     val averageMonthlyNetSalaryAfterTax: Float?,
-    val mortgageInterestRatePercentagesYearly: Float?,
 )
